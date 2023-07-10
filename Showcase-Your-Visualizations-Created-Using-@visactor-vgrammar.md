@@ -24,7 +24,7 @@ Don't be shy to addd you showcase in the following table:
 | Codesandbox demo | The name of author | Additional Info |
 | -- | -- | -- |
 |[Simple bar chart](https://codesandbox.io/s/visactor-vgrammar-issue-template-fkx24s) |xile611 | dingling112@email |
-|[Timeline animation](https://codesandbox.io/s/vgrammar-timeline-animation-j3mdwq) |xuanhun| https://www.zhihu.com/people/xuan-hun|
-
+|[Timeline animation](https://codesandbox.io/s/vgrammar-timeline-animation-j3mdwq) |xuanhun| [twiter](https://twitter.com/xuanhun1)|
+|[Tree for Python Hacking](https://codesandbox.io/s/vgrammar-tree-python-hacking-9ym8f8) |xuanhun| [twiter](https://twitter.com/xuanhun1)|
 
 
