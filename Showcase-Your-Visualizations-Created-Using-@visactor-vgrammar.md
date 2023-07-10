@@ -21,9 +21,9 @@ To ensure that your showcase entry is accepted, please follow these guidelines:
 
 Don't be shy to addd you showcase in the following table:
 
-|The name of Visualization | link of Codesandbox demo | The name of author | The email of author |
-| -- | -- | -- | -- |
-|||||
+| Codesandbox demo | The name of author | ✉️ The email of author |
+| -- | -- | -- |
+|[Simple bar chart](https://codesandbox.io/s/visactor-vgrammar-issue-template-fkx24s) |xile611 | dingling112@email |
 
 
 
