@@ -6,14 +6,16 @@ To showcase your visualizations, follow these simple steps:
 1. Fork this [template of CodeSandbox](https://codesandbox.io/s/visactor-vgrammar-issue-template-fkx24s)
 
 2. Create a new public CodeSanbox work, the file name should be descriptive of your visualization.
-3. Edite this page and add your demo to the list.
+
+3. Add the information of your work in the bottom table
+
 
 ## Guidelines
 To ensure that your showcase entry is accepted, please follow these guidelines:
 
 1. Your visualization must be created using @visactor/vgrammar.
 
-2. Your dat in the visualization should be public.
+2. Your data in the visualization should be public.
 
 ## All the ShowCase
 
