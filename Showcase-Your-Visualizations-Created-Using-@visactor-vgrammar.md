@@ -21,10 +21,10 @@ To ensure that your showcase entry is accepted, please follow these guidelines:
 
 Don't be shy to addd you showcase in the following table:
 
-| Codesandbox demo | The name of author | ✉️ The email of author |
+| Codesandbox demo | The name of author | Additional Info |
 | -- | -- | -- |
 |[Simple bar chart](https://codesandbox.io/s/visactor-vgrammar-issue-template-fkx24s) |xile611 | dingling112@email |
-
+|[Timeline animation](https://codesandbox.io/s/vgrammar-timeline-animation-j3mdwq) |xuanhun| https://www.zhihu.com/people/xuan-hun|
 
 
 
